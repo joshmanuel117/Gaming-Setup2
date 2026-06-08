@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gears of War</title> 
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/styles/gears-of-war.css">
+</head>
+<body>
+    <img src="/img/logo_gears.png" alt="Gears of War Logo" height="200" width="500"
+    style="filter: drop-shadow(0 0 10px #f60000) drop-shadow(0 0 20px #00d9ff);">
+    <p>La serie Gears of War es una de las franquicias más reconocidas en el género de los videojuegos de disparos en tercera persona. 
+        Desarrollada por Epic Games y publicada por Microsoft Studios, la serie se centra en la lucha de la humanidad contra 
+        una raza de criaturas conocidas como los Locust, que emergen de debajo de la tierra para atacar a la humanidad. El juego es 
+        conocido por su jugabilidad intensa, su historia épica y su estilo visual oscuro y atmosférico.</p>
+    
+        <h2>🔥Aqui te nuestro un top de los mejores juegos de Gears of War según la crítica🔥</h2>
+<br>
+    <div class="accordion">
+        <div class="accordion-item">
+            <div class="accordion-header">1. Gears of War 2 (100/100)</div>
+            <div class="accordion-content">
+                <p>Considerado por muchos como el mejor de toda la saga. La guerra contra los Locust se intensifica 
+                cuando las ciudades humanas comienzan a hundirse misteriosamente. Marcus y Delta Squad emprenden una 
+                ofensiva a gran escala para detener la amenaza desde su origen.
+                <br>
+                La historia adquiere una profundidad emocional notable, especialmente a través de la búsqueda de Dom Santiago 
+                por encontrar a su esposa María. El juego amplía enormemente el universo, introduce enemigos más variados y 
+                presenta algunas de las batallas más espectaculares de la franquicia.</p>
+                <img src="/img/gears-of-war-2-portada.jpg" alt="Gears of War 2" height="400" width="300">
+            </div>
+        </div>
+    </div>
+
+        <script>
+            const headers = document.querySelectorAll('.accordion-header');
+            headers.forEach(header => {
+                header.addEventListener('click', () => {
+                    const item = header.parentElement;
+                    const accordion = item.parentElement;
+                
+                    accordion.querySelectorAll('.accordion-item').forEach(i => {
+                        if (i !== item) {
+                            i.classList.remove('active');
+                        }
+                });
+                item.classList.toggle('active');
+            });
+        });
+    </script>
+    
+    <a href="/index.html">Volver al inicio</a>
+</body>
+</html>
